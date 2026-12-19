@@ -1,5 +1,5 @@
-<!-- curated-import -->
-> **Curated import:** Originally created by [@openai](https://github.com/openai) in [openai/openai-chatkit-starter-app](https://github.com/openai/openai-chatkit-starter-app). Imported under the **MIT** license with the original commit history, license, and credits preserved.
+<!-- imported-from-upstream -->
+**Originally created by [@openai](https://github.com/openai) in [openai/openai-chatkit-starter-app](https://github.com/openai/openai-chatkit-starter-app).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
 
 ---
 
